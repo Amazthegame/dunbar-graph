@@ -1,0 +1,1244 @@
+[
+  {
+    "description": "Bio sister ring 5, 40d: stable",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "d01",
+      "relationship": {
+        "type": "KINSHIP_FAMILY",
+        "is_biological_kin": true,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-09-23T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Bio sister ring 5, 41d: stable",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "d02",
+      "relationship": {
+        "type": "KINSHIP_FAMILY",
+        "is_biological_kin": true,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-09-22T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Bio sister ring 5, 42d: alert at exact boundary",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "d03",
+      "relationship": {
+        "type": "KINSHIP_FAMILY",
+        "is_biological_kin": true,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-09-21T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Bio sister ring 5, 43d: alert",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "d04",
+      "relationship": {
+        "type": "KINSHIP_FAMILY",
+        "is_biological_kin": true,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-09-20T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Bio sister ring 5, 83d: still alert",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "d05",
+      "relationship": {
+        "type": "KINSHIP_FAMILY",
+        "is_biological_kin": true,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-08-11T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Bio sister ring 5, 84d: decay to 15",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "d06",
+      "relationship": {
+        "type": "KINSHIP_FAMILY",
+        "is_biological_kin": true,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-08-10T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "DECAY",
+      "reason": "DRIFT_DECAY",
+      "to_ring": 15,
+      "drift_state": "DECAY",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Non-bio kin ring 5, 13d: stable",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "n01",
+      "relationship": {
+        "type": "KINSHIP_FAMILY",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-10-20T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Non-bio kin ring 5, 15d: alert (no insulation)",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "n02",
+      "relationship": {
+        "type": "KINSHIP_FAMILY",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-10-18T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Non-bio kin ring 5, 28d: decay to 15",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "n03",
+      "relationship": {
+        "type": "KINSHIP_FAMILY",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-10-05T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "DECAY",
+      "reason": "DRIFT_DECAY",
+      "to_ring": 15,
+      "drift_state": "DECAY",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Professional ring 15, 14d: stable",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "p01",
+      "relationship": {
+        "type": "PROFESSIONAL_FUNCTIONAL",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 15,
+        "current_ring": 15,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-10-19T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 15,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Professional ring 15, 15d: alert",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "p02",
+      "relationship": {
+        "type": "PROFESSIONAL_FUNCTIONAL",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 15,
+        "current_ring": 15,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-10-18T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 15,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Professional ring 15, 25d: alert",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "p03",
+      "relationship": {
+        "type": "PROFESSIONAL_FUNCTIONAL",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 15,
+        "current_ring": 15,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-10-08T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 15,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Professional ring 15, 29d: alert",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "p04",
+      "relationship": {
+        "type": "PROFESSIONAL_FUNCTIONAL",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 15,
+        "current_ring": 15,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-10-04T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 15,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Professional ring 15, 30d: decay to 50",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "p05",
+      "relationship": {
+        "type": "PROFESSIONAL_FUNCTIONAL",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 15,
+        "current_ring": 15,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-10-03T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "DECAY",
+      "reason": "DRIFT_DECAY",
+      "to_ring": 50,
+      "drift_state": "DECAY",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Friend ring 150, 179d: stable",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "f01",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 150,
+        "current_ring": 150,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-05-07T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 150,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Friend ring 150, 180d: alert",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "f02",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 150,
+        "current_ring": 150,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-05-06T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 150,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Friend ring 150, 190d: alert",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "f03",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 150,
+        "current_ring": 150,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-04-26T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 150,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Friend ring 150, 359d: alert",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "f04",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 150,
+        "current_ring": 150,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2025-11-08T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 150,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Friend ring 150, 360d: exits to outer",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "f05",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 150,
+        "current_ring": 150,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2025-11-07T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "DECAY",
+      "reason": "DRIFT_DECAY",
+      "to_ring": null,
+      "drift_state": "DECAY",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Friend ring 5, 28d: decay to 15",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "r01",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-10-05T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "DECAY",
+      "reason": "DRIFT_DECAY",
+      "to_ring": 15,
+      "drift_state": "DECAY",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Friend ring 15, 60d: decay to 50",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "r02",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 15,
+        "current_ring": 15,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-09-03T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "DECAY",
+      "reason": "DRIFT_DECAY",
+      "to_ring": 50,
+      "drift_state": "DECAY",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Friend ring 50, 180d: decay to 150",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "r03",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 50,
+        "current_ring": 50,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-05-06T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "DECAY",
+      "reason": "DRIFT_DECAY",
+      "to_ring": 150,
+      "drift_state": "DECAY",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Partner ring 5, 14d: alert (1.0x assumption)",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "m01",
+      "relationship": {
+        "type": "ROMANTIC_PARTNER",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-10-19T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Friend ring 5, 0d: stable",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "m02",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-02T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Friend ring 5, never touched, classified 20d ago: alert",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "m03",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2026-10-13T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": null,
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Outer node, 1000d: stays stable",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "m04",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": null,
+        "current_ring": null,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2024-02-06T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": null
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": null,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Pulse promote, first qualifying pulse: streak 1, no move",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "u01",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 50,
+        "current_ring": 50,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-01T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 8,
+          "interval_days": 14,
+          "processed": false
+        }
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 50,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 1,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Pulse promote, second qualifying pulse: 50 -> 15",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "u02",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 50,
+        "current_ring": 50,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-01T00:00:00Z",
+        "promote_streak": 1,
+        "demote_streak": 0,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 8,
+          "interval_days": 14,
+          "processed": false
+        }
+      }
+    },
+    "expected": {
+      "verdict": "PROMOTE",
+      "reason": "PULSE_PROMOTE",
+      "to_ring": 15,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Pulse promote blocked by full ring 15",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "u03",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 50,
+        "current_ring": 50,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-01T00:00:00Z",
+        "promote_streak": 1,
+        "demote_streak": 0,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 8,
+          "interval_days": 14,
+          "processed": false
+        }
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "PROMOTE_BLOCKED_CAPACITY",
+      "to_ring": 50,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 2,
+      "demote_streak": 0
+    },
+    "ring_occupancy": {
+      "15": 10
+    }
+  },
+  {
+    "description": "Pulse promote withheld while drift alert is active",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "u04",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 50,
+        "current_ring": 50,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-08-04T00:00:00Z",
+        "promote_streak": 1,
+        "demote_streak": 0,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 8,
+          "interval_days": 14,
+          "processed": false
+        }
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 50,
+      "drift_state": "DRIFT_ALERT",
+      "drift_alert": true,
+      "promote_streak": 2,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Kin interval scaling: bio kin 21d interval, closeness 9 -> promote to 5",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "u05",
+      "relationship": {
+        "type": "KINSHIP_FAMILY",
+        "is_biological_kin": true,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 15,
+        "current_ring": 15,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-01T00:00:00Z",
+        "promote_streak": 1,
+        "demote_streak": 0,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 9,
+          "interval_days": 21,
+          "processed": false
+        }
+      }
+    },
+    "expected": {
+      "verdict": "PROMOTE",
+      "reason": "PULSE_PROMOTE",
+      "to_ring": 5,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Same inputs for a friend: 21d interval only supports ring 15 -> hold",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "u06",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 15,
+        "current_ring": 15,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-01T00:00:00Z",
+        "promote_streak": 1,
+        "demote_streak": 0,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 9,
+          "interval_days": 21,
+          "processed": false
+        }
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 15,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Outer node promotes one ring at a time: outer -> 150",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "u07",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": null,
+        "current_ring": null,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-01T00:00:00Z",
+        "promote_streak": 1,
+        "demote_streak": 0,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 5,
+          "interval_days": 90,
+          "processed": false
+        }
+      }
+    },
+    "expected": {
+      "verdict": "PROMOTE",
+      "reason": "PULSE_PROMOTE",
+      "to_ring": 150,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Ring 5 node cannot promote: hold resets streaks",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "u08",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 5,
+        "current_ring": 5,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-01T00:00:00Z",
+        "promote_streak": 3,
+        "demote_streak": 0,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 10,
+          "interval_days": 1,
+          "processed": false
+        }
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 5,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Processed pulse ignored: stored streaks unchanged",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "u09",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 50,
+        "current_ring": 50,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-01T00:00:00Z",
+        "promote_streak": 1,
+        "demote_streak": 0,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 9,
+          "interval_days": 1,
+          "processed": true
+        }
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 50,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 1,
+      "demote_streak": 0
+    }
+  },
+  {
+    "description": "Pulse demote, first weak pulse: streak 1, no move",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "w01",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 15,
+        "current_ring": 15,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-01T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 0,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 4,
+          "interval_days": 90,
+          "processed": false
+        }
+      }
+    },
+    "expected": {
+      "verdict": "STABLE",
+      "reason": "NO_CHANGE",
+      "to_ring": 15,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 1
+    }
+  },
+  {
+    "description": "Pulse demote, second weak pulse: 15 -> 50",
+    "now": "2026-11-02T00:00:00Z",
+    "node": {
+      "node_id": "w02",
+      "relationship": {
+        "type": "CHOSEN_FRIEND",
+        "is_biological_kin": false,
+        "tags": []
+      },
+      "classification": {
+        "baseline_ring": 15,
+        "current_ring": 15,
+        "classified_at": "2025-09-28T00:00:00Z"
+      },
+      "metrics": {
+        "last_touchpoint_at": "2026-11-01T00:00:00Z",
+        "promote_streak": 0,
+        "demote_streak": 1,
+        "latest_pulse": {
+          "answered_at": "2026-11-02T00:00:00Z",
+          "closeness": 4,
+          "interval_days": 90,
+          "processed": false
+        }
+      }
+    },
+    "expected": {
+      "verdict": "DECAY",
+      "reason": "PULSE_DEMOTE",
+      "to_ring": 50,
+      "drift_state": "STABLE",
+      "drift_alert": false,
+      "promote_streak": 0,
+      "demote_streak": 0
+    }
+  }
+]

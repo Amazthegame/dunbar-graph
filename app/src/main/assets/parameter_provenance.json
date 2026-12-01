@@ -1,0 +1,235 @@
+{
+  "sources": {
+    "DS1995": {
+      "key": "DS1995",
+      "citation": "Dunbar & Spoors 1995, Human Nature 6(3):273-290"
+    },
+    "HD2003": {
+      "key": "HD2003",
+      "citation": "Hill & Dunbar 2003, Human Nature 14(1):53-72"
+    },
+    "RD2015": {
+      "key": "RD2015",
+      "citation": "Roberts & Dunbar 2015, Human Nature 26(4):426-450, doi:10.1007/s12110-015-9242-7"
+    },
+    "D2018": {
+      "key": "D2018",
+      "citation": "Dunbar 2018, Trends in Cognitive Sciences 22(1) (The Anatomy of Friendship)"
+    },
+    "D1998": {
+      "key": "D1998",
+      "citation": "Dunbar 1998, Evolutionary Anthropology 6:178-190"
+    },
+    "BL1979": {
+      "key": "BL1979",
+      "citation": "Buys & Larsen 1979, Psychological Reports 45:547-553"
+    },
+    "H2019": {
+      "key": "H2019",
+      "citation": "Hall 2019, J Social and Personal Relationships 36(4):1278-1296"
+    },
+    "GB2014": {
+      "key": "GB2014",
+      "citation": "Groeger & Buttle 2014, European Journal of Marketing 48(7/8):1186-1208"
+    },
+    "H2022": {
+      "key": "H2022",
+      "citation": "Hall et al. 2022, Journal of Computer-Mediated Communication 28(1), article zmac026 (Which mediated social interactions satisfy the need to belong?)"
+    }
+  },
+  "entries": [
+    {
+      "key": "ring_sizes",
+      "value": "5/15/50/150 cumulative",
+      "status": "SOURCED_AVERAGE",
+      "sources": ["D1998", "D2018", "HD2003"],
+      "note": "Population averages with wide spread (support clique 4.72, SD 2.95; sympathy group 11.6, SD 5.64, DS1995)."
+    },
+    {
+      "key": "capacity_caps",
+      "value": "5/10/35/100 exclusive",
+      "status": "ASSUMED",
+      "sources": [],
+      "note": "App rule. The sources describe averages, not limits. RD2015 found that adding new friends predicted greater declines in closeness to existing friends and kin."
+    },
+    {
+      "key": "silence_ring15",
+      "value": "30 d",
+      "status": "ADAPTED",
+      "sources": ["DS1995", "D2018"],
+      "note": "Monthly contact defines the roughly-15 group."
+    },
+    {
+      "key": "silence_ring5",
+      "value": "14 d",
+      "status": "ADAPTED",
+      "sources": ["D2018"],
+      "note": "Weekly contact rate for the inner 5; doubling it as tolerance is assumed."
+    },
+    {
+      "key": "silence_ring50",
+      "value": "90 d",
+      "status": "ASSUMED",
+      "sources": [],
+      "note": "No contact rate for this layer in the papers reviewed."
+    },
+    {
+      "key": "silence_ring150",
+      "value": "180 d",
+      "status": "ADAPTED",
+      "sources": ["HD2003", "D2018"],
+      "note": "Yearly contact; the app is stricter by assumption."
+    },
+    {
+      "key": "kin_multiplier",
+      "value": "3.0",
+      "status": "ASSUMED",
+      "sources": ["RD2015", "D2018"],
+      "note": "Direction sourced: over an 18-month school-to-university transition (25 students, 1291 network members), closeness to kin rose while closeness to friends fell, and 70.3% of inner-layer kin versus 48.6% of inner-layer friends stayed inner (RD2015). The size of the multiplier and its extension to silence tolerance are not sourced."
+    },
+    {
+      "key": "affinal_kin",
+      "value": "open",
+      "status": "MIXED",
+      "sources": ["RD2015", "HD2003"],
+      "note": "RD2015 combines genetic and affinal kin, citing earlier work that affines follow the same contact-closeness rules as genetic kin; HD2003 notes affinal kin may get less attention or be under-identified."
+    },
+    {
+      "key": "professional_multiplier",
+      "value": "0.5",
+      "status": "ASSUMED",
+      "sources": ["H2019", "HD2003"],
+      "note": "Work contact is a weak closeness signal and partly passive; neither paper gives a silence-tolerance value."
+    },
+    {
+      "key": "romantic_multiplier",
+      "value": "1.0",
+      "status": "ASSUMED",
+      "sources": [],
+      "note": "No source."
+    },
+    {
+      "key": "decay_at_2x",
+      "value": "2.0",
+      "status": "ASSUMED",
+      "sources": ["D2018"],
+      "note": "Literature describes gradual decline over months; the stepwise rule is the app's."
+    },
+    {
+      "key": "pulse_streak",
+      "value": "2",
+      "status": "ASSUMED",
+      "sources": ["RD2015"],
+      "note": "Upward moves between layers were rare; streak length is unsourced."
+    },
+    {
+      "key": "pulse_scale",
+      "value": "1-10",
+      "status": "ADAPTED",
+      "sources": ["RD2015", "HD2003"],
+      "note": "Studies differ (0-10 and 1-10)."
+    },
+    {
+      "key": "questionnaire_wording",
+      "value": "see UI",
+      "status": "ADAPTED",
+      "sources": ["DS1995", "BL1979", "D2018", "HD2003"],
+      "note": "Criteria drawn from these papers, not verbatim items."
+    },
+    {
+      "key": "score_channel_weights",
+      "value": "IN_PERSON 1.0, VIDEO_CALL 0.9, PHONE_CALL 0.5, VOICE_NOTE 0.4, TEXT 0.3, SOCIAL_REACTION 0.1, UNSPECIFIED 0.3",
+      "status": "ASSUMED",
+      "sources": ["D2018", "H2022"],
+      "note": "Only the ordering is sourced, and the sources differ on video. D2018: face-to-face and video above phone and text in a diary study. H2022 (cross-sectional, self-reported; analysed N=1,747 US adults in 2021, plus an experiment and a diary study): the authors report face-to-face and voice calls as most connecting, texting and video calls less so, social media and email not; direction of cause unknown. The sizes are assumed."
+    },
+    {
+      "key": "score_striving_multiplier",
+      "value": "1.5 / 0.5",
+      "status": "ASSUMED",
+      "sources": ["H2019"],
+      "note": "Direction sourced; size assumed."
+    },
+    {
+      "key": "score_closed_system",
+      "value": "0.5",
+      "status": "ASSUMED",
+      "sources": ["H2019"],
+      "note": "Direction sourced; size assumed."
+    },
+    {
+      "key": "score_gain_per_hour",
+      "value": "0.02",
+      "status": "ASSUMED",
+      "sources": ["H2019"],
+      "note": "Loosely scaled to roughly 100 hours between adjacent friendship tiers; points per tier assumed."
+    },
+    {
+      "key": "score_decay",
+      "value": "0.5 per 30 d overdue, cap 3.0",
+      "status": "ASSUMED",
+      "sources": ["RD2015", "D2018"],
+      "note": "Direction sourced; size assumed."
+    },
+    {
+      "key": "closeness_to_ring",
+      "value": "5: 9, 15: 7, 50: 5, 150: 3",
+      "status": "ASSUMED",
+      "sources": [],
+      "note": "App rule; the papers do not give closeness cut-offs."
+    },
+    {
+      "key": "pulse_interval_to_ring",
+      "value": "5: 7 d, 15: 30 d, 50: 90 d, 150: 365 d",
+      "status": "ADAPTED",
+      "sources": ["DS1995", "HD2003", "D2018"],
+      "note": "Weekly, monthly and yearly contact rates match the reported rates for the 5, 15 and 150 layers; the 90 d value for the 50 layer is assumed."
+    },
+    {
+      "key": "silence_as_drift_signal",
+      "value": "days since last contact",
+      "status": "ADAPTED",
+      "sources": ["RD2015", "HD2003"],
+      "note": "In RD2015, more days since last contact predicted a larger fall in closeness for friends (clearest for female participants), measured over 18 months in 25 students, not over days."
+    },
+    {
+      "key": "pulse_reminder_interval",
+      "value": "5: 90 d, 15: 90 d, 50: 180 d; max one notification per 7 d; quiet hours 21:00-08:00",
+      "status": "ASSUMED",
+      "sources": ["RD2015", "DS1995", "GB2014"],
+      "note": "RD2015 re-measured closeness at roughly 9-month intervals; DS1995 and GB2014 kept respondent burden low; no paper gives a reminder cadence."
+    },
+    {
+      "key": "partner_review_prompt",
+      "value": "partner in ring 50, 150 or outside the rings",
+      "status": "ASSUMED",
+      "sources": ["D2018"],
+      "note": "D2018 describes the innermost layer as primary partner(s); the review threshold is the app's choice. RD2015 analysed kin and friends only."
+    },
+    {
+      "key": "time_bucket_minutes",
+      "value": "LT5M 3, 5_30M 18, 30_120M 75, 2_8H 300, GT8H 600, none 5",
+      "status": "ASSUMED",
+      "sources": [],
+      "note": "Bucket midpoints; the open-ended top bucket is a guess."
+    },
+    {
+      "key": "time_budget_reference",
+      "value": "inner 5 about 40% of social time; inner 15 about 60% (cumulative)",
+      "status": "SOURCED_AVERAGE",
+      "sources": ["D2018"],
+      "note": "Population averages, not targets."
+    },
+    {
+      "key": "hall_reference_hours",
+      "value": "casual friend 43-94 h; friend 57-164 h; good/best friend 119-219 h",
+      "status": "ADAPTED",
+      "sources": ["H2019"],
+      "note": "H2019: hours at which the modelled chance of being labelled the higher level rather than the adjacent lower level first exceeds 50%. Lower figures: Study 2 (students, about 3 weeks after meeting). Upper figures: Study 1 (adults, about 3 months, retrospective; the author considers them likely inflated). New friendships only; not ring cut-offs."
+    }
+  ],
+  "reference_averages": {
+    "text": "kin share of the network about 21% (HD2003) to 37.5% (DS1995, monthly network); maximum network 153.5, SD 84.5, and 124.9 for people actively contacted (HD2003).",
+    "label": "small, non-representative UK samples"
+  }
+}

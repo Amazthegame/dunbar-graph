@@ -1,0 +1,312 @@
+{
+  "vectors": [
+    {
+      "id": 1,
+      "description": "No anchor -> null",
+      "anchor": null,
+      "anchorDaysAgo": null,
+      "silenceDays": 10.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [],
+      "expectedEstimate": null
+    },
+    {
+      "id": 2,
+      "description": "A=7, no touchpoints, silence 10, threshold 30 -> 7.000",
+      "anchor": 7.0,
+      "anchorDaysAgo": 10.0,
+      "silenceDays": 10.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [],
+      "expectedEstimate": 7.000
+    },
+    {
+      "id": 3,
+      "description": "A=7, silence 60, threshold 30 -> 6.500",
+      "anchor": 7.0,
+      "anchorDaysAgo": 60.0,
+      "silenceDays": 60.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [],
+      "expectedEstimate": 6.500
+    },
+    {
+      "id": 4,
+      "description": "A=7, silence 150, threshold 30 -> 5.000",
+      "anchor": 7.0,
+      "anchorDaysAgo": 150.0,
+      "silenceDays": 150.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [],
+      "expectedEstimate": 5.000
+    },
+    {
+      "id": 5,
+      "description": "A=7, silence 400, threshold 30 -> 4.000 (decay cap)",
+      "anchor": 7.0,
+      "anchorDaysAgo": 400.0,
+      "silenceDays": 400.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [],
+      "expectedEstimate": 4.000
+    },
+    {
+      "id": 6,
+      "description": "A=7, silence 5, IN_PERSON 5_30M, no tags -> 7.006",
+      "anchor": 7.0,
+      "anchorDaysAgo": 10.0,
+      "silenceDays": 5.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [
+        {
+          "daysAgo": 5.0,
+          "channel": "IN_PERSON",
+          "durationBucket": "5_30M",
+          "episodeTags": []
+        }
+      ],
+      "expectedEstimate": 7.006
+    },
+    {
+      "id": 7,
+      "description": "A=7, silence 3, IN_PERSON GT8H, tag MEANINGFUL_TALK -> 7.300",
+      "anchor": 7.0,
+      "anchorDaysAgo": 10.0,
+      "silenceDays": 3.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [
+        {
+          "daysAgo": 3.0,
+          "channel": "IN_PERSON",
+          "durationBucket": "GT8H",
+          "episodeTags": ["MEANINGFUL_TALK"]
+        }
+      ],
+      "expectedEstimate": 7.300
+    },
+    {
+      "id": 8,
+      "description": "Same as 7 but PROFESSIONAL node -> 7.150",
+      "anchor": 7.0,
+      "anchorDaysAgo": 10.0,
+      "silenceDays": 3.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "PROFESSIONAL",
+      "touchpoints": [
+        {
+          "daysAgo": 3.0,
+          "channel": "IN_PERSON",
+          "durationBucket": "GT8H",
+          "episodeTags": ["MEANINGFUL_TALK"]
+        }
+      ],
+      "expectedEstimate": 7.150
+    },
+    {
+      "id": 9,
+      "description": "A=7, silence 3, twenty IN_PERSON GT8H touchpoints, no tags -> 9.000 (gain cap)",
+      "anchor": 7.0,
+      "anchorDaysAgo": 25.0,
+      "silenceDays": 3.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpointsRepeat": {
+        "count": 20,
+        "daysAgo": 3.0,
+        "channel": "IN_PERSON",
+        "durationBucket": "GT8H",
+        "episodeTags": []
+      },
+      "expectedEstimate": 9.000
+    },
+    {
+      "id": 10,
+      "description": "A=9.5 with the same twenty touchpoints -> 10.000 (upper clamp)",
+      "anchor": 9.5,
+      "anchorDaysAgo": 25.0,
+      "silenceDays": 3.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpointsRepeat": {
+        "count": 20,
+        "daysAgo": 3.0,
+        "channel": "IN_PERSON",
+        "durationBucket": "GT8H",
+        "episodeTags": []
+      },
+      "expectedEstimate": 10.000
+    },
+    {
+      "id": 11,
+      "description": "A=1.5, silence 400, threshold 30 -> 1.000 (lower clamp)",
+      "anchor": 1.5,
+      "anchorDaysAgo": 400.0,
+      "silenceDays": 400.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [],
+      "expectedEstimate": 1.000
+    },
+    {
+      "id": 12,
+      "description": "A=7, silence 3, VIDEO_CALL 30_120M, tags JOKING and CATCH_UP -> 7.034",
+      "anchor": 7.0,
+      "anchorDaysAgo": 10.0,
+      "silenceDays": 3.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [
+        {
+          "daysAgo": 3.0,
+          "channel": "VIDEO_CALL",
+          "durationBucket": "30_120M",
+          "episodeTags": ["JOKING", "CATCH_UP"]
+        }
+      ],
+      "expectedEstimate": 7.034
+    },
+    {
+      "id": 13,
+      "description": "A=6, silence 70, threshold 30, PHONE_CALL 30_120M and IN_PERSON 2_8H, no tags -> 5.446",
+      "anchor": 6.0,
+      "anchorDaysAgo": 70.0,
+      "silenceDays": 70.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [
+        {
+          "daysAgo": 15.0,
+          "channel": "PHONE_CALL",
+          "durationBucket": "30_120M",
+          "episodeTags": []
+        },
+        {
+          "daysAgo": 10.0,
+          "channel": "IN_PERSON",
+          "durationBucket": "2_8H",
+          "episodeTags": []
+        }
+      ],
+      "expectedEstimate": 5.446
+    },
+    {
+      "id": 14,
+      "description": "Same touchpoints as 13 in reverse order -> identical to 13",
+      "anchor": 6.0,
+      "anchorDaysAgo": 70.0,
+      "silenceDays": 70.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [
+        {
+          "daysAgo": 10.0,
+          "channel": "IN_PERSON",
+          "durationBucket": "2_8H",
+          "episodeTags": []
+        },
+        {
+          "daysAgo": 15.0,
+          "channel": "PHONE_CALL",
+          "durationBucket": "30_120M",
+          "episodeTags": []
+        }
+      ],
+      "expectedEstimate": 5.446
+    },
+    {
+      "id": 15,
+      "description": "Touchpoints dated before the anchor or after now are ignored -> same as vector 2",
+      "anchor": 7.0,
+      "anchorDaysAgo": 10.0,
+      "silenceDays": 10.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [
+        {
+          "daysAgo": 15.0,
+          "channel": "IN_PERSON",
+          "durationBucket": "GT8H",
+          "episodeTags": ["MEANINGFUL_TALK"]
+        },
+        {
+          "daysAgo": -2.0,
+          "channel": "IN_PERSON",
+          "durationBucket": "GT8H",
+          "episodeTags": ["MEANINGFUL_TALK"]
+        }
+      ],
+      "expectedEstimate": 7.000
+    },
+    {
+      "id": 16,
+      "description": "Silence exactly equal to threshold (30 and 30), A=7 -> 7.000",
+      "anchor": 7.0,
+      "anchorDaysAgo": 30.0,
+      "silenceDays": 30.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [],
+      "expectedEstimate": 7.000
+    },
+    {
+      "id": 17,
+      "description": "Outer-zone node (threshold null), A=7, silence 400 -> 7.000",
+      "anchor": 7.0,
+      "anchorDaysAgo": 400.0,
+      "silenceDays": 400.0,
+      "thresholdDays": null,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [],
+      "expectedEstimate": 7.000
+    },
+    {
+      "id": 18,
+      "description": "A=7, silence 3, TEXT GT8H, only tag SMALL_TALK -> 7.030",
+      "anchor": 7.0,
+      "anchorDaysAgo": 10.0,
+      "silenceDays": 3.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [
+        {
+          "daysAgo": 3.0,
+          "channel": "TEXT",
+          "durationBucket": "GT8H",
+          "episodeTags": ["SMALL_TALK"]
+        }
+      ],
+      "expectedEstimate": 7.030
+    },
+    {
+      "id": 19,
+      "description": "hours_90d: IN_PERSON 2_8H 10 days ago plus PHONE_CALL 30_120M 100 days ago -> 5.000",
+      "anchor": 7.0,
+      "anchorDaysAgo": 120.0,
+      "silenceDays": 10.0,
+      "thresholdDays": 30.0,
+      "relationshipType": "CHOSEN_FRIEND",
+      "touchpoints": [
+        {
+          "daysAgo": 10.0,
+          "channel": "IN_PERSON",
+          "durationBucket": "2_8H",
+          "episodeTags": []
+        },
+        {
+          "daysAgo": 100.0,
+          "channel": "PHONE_CALL",
+          "durationBucket": "30_120M",
+          "episodeTags": []
+        }
+      ],
+      "expectedHours90d": 5.000
+    }
+  ]
+}

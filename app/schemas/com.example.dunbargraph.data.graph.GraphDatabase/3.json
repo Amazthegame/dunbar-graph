@@ -1,0 +1,292 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 3,
+    "identityHash": "aadf9ddeb60a95177c84a9f56275b49e",
+    "entities": [
+      {
+        "tableName": "graph_nodes",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`nodeId` TEXT NOT NULL, `relationshipType` TEXT NOT NULL, `isBiologicalKin` INTEGER NOT NULL, `baselineRing` INTEGER, `currentRing` INTEGER, `classifiedAtEpochMs` INTEGER NOT NULL, `lastTouchpointAtEpochMs` INTEGER, `promoteStreak` INTEGER NOT NULL, `demoteStreak` INTEGER NOT NULL, `latestPulseAnsweredAtEpochMs` INTEGER, `latestPulseCloseness` INTEGER, `latestPulseIntervalDays` INTEGER, `latestPulseProcessed` INTEGER NOT NULL, `distanceBucket` TEXT NOT NULL, PRIMARY KEY(`nodeId`))",
+        "fields": [
+          {
+            "fieldPath": "nodeId",
+            "columnName": "nodeId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "relationshipType",
+            "columnName": "relationshipType",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isBiologicalKin",
+            "columnName": "isBiologicalKin",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "baselineRing",
+            "columnName": "baselineRing",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "currentRing",
+            "columnName": "currentRing",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "classifiedAtEpochMs",
+            "columnName": "classifiedAtEpochMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lastTouchpointAtEpochMs",
+            "columnName": "lastTouchpointAtEpochMs",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "promoteStreak",
+            "columnName": "promoteStreak",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "demoteStreak",
+            "columnName": "demoteStreak",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "latestPulseAnsweredAtEpochMs",
+            "columnName": "latestPulseAnsweredAtEpochMs",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "latestPulseCloseness",
+            "columnName": "latestPulseCloseness",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "latestPulseIntervalDays",
+            "columnName": "latestPulseIntervalDays",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "latestPulseProcessed",
+            "columnName": "latestPulseProcessed",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "distanceBucket",
+            "columnName": "distanceBucket",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "nodeId"
+          ]
+        }
+      },
+      {
+        "tableName": "touchpoints",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `nodeId` TEXT NOT NULL, `timestampEpochMs` INTEGER NOT NULL, `source` TEXT NOT NULL, `channel` TEXT NOT NULL, `durationBucket` TEXT, `activity` TEXT, `episodeTags` TEXT)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nodeId",
+            "columnName": "nodeId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timestampEpochMs",
+            "columnName": "timestampEpochMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "source",
+            "columnName": "source",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "channel",
+            "columnName": "channel",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "durationBucket",
+            "columnName": "durationBucket",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "activity",
+            "columnName": "activity",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "episodeTags",
+            "columnName": "episodeTags",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_touchpoints_nodeId",
+            "unique": false,
+            "columnNames": [
+              "nodeId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_touchpoints_nodeId` ON `${TABLE_NAME}` (`nodeId`)"
+          }
+        ]
+      },
+      {
+        "tableName": "pulse_checks",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `nodeId` TEXT NOT NULL, `timestampEpochMs` INTEGER NOT NULL, `closeness` INTEGER NOT NULL, `intervalDays` INTEGER NOT NULL, `resultingVerdict` TEXT NOT NULL, `resultingRing` INTEGER)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nodeId",
+            "columnName": "nodeId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timestampEpochMs",
+            "columnName": "timestampEpochMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "closeness",
+            "columnName": "closeness",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "intervalDays",
+            "columnName": "intervalDays",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "resultingVerdict",
+            "columnName": "resultingVerdict",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "resultingRing",
+            "columnName": "resultingRing",
+            "affinity": "INTEGER"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_pulse_checks_nodeId",
+            "unique": false,
+            "columnNames": [
+              "nodeId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_pulse_checks_nodeId` ON `${TABLE_NAME}` (`nodeId`)"
+          }
+        ]
+      },
+      {
+        "tableName": "layer_history",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `nodeId` TEXT NOT NULL, `timestampEpochMs` INTEGER NOT NULL, `fromRing` INTEGER, `toRing` INTEGER, `triggerReason` TEXT NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "nodeId",
+            "columnName": "nodeId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "timestampEpochMs",
+            "columnName": "timestampEpochMs",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fromRing",
+            "columnName": "fromRing",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "toRing",
+            "columnName": "toRing",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "triggerReason",
+            "columnName": "triggerReason",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_layer_history_nodeId",
+            "unique": false,
+            "columnNames": [
+              "nodeId"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_layer_history_nodeId` ON `${TABLE_NAME}` (`nodeId`)"
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'aadf9ddeb60a95177c84a9f56275b49e')"
+    ]
+  }
+}

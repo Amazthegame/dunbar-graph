@@ -1,0 +1,6 @@
+{
+  "name": "Dunbar Graph",
+  "description": "Local-first privacy-preserving Robin Dunbar relationship rings tracker with encrypted vault and drift detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
